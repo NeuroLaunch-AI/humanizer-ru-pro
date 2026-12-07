@@ -1,4 +1,4 @@
-# Humanizer-RU Pro
+# Антинейротекст (Humanizer-RU Pro)
 
 Skill для AI-агентов. Убирает следы машинной генерации из русскоязычного текста.
 
@@ -11,13 +11,22 @@ Skill для AI-агентов. Убирает следы машинной ге�
 - Чек-лист из 12 пунктов перед сдачей
 - Оценка качества 1-10 по 5 критериям
 
+## Поставить за 2 минуты, без кода
+
+1. Скачай [humanizer-ru-pro.zip](https://github.com/NeuroLaunch-AI/humanizer-ru-pro/releases/latest/download/humanizer-ru-pro.zip). Архив не распаковывай.
+2. В Claude.ai открой **Settings → Capabilities** и включи **Code execution and file creation** (в новом меню **Create and edit files**).
+3. Открой **[Customize → Skills](https://claude.ai/customize/skills)**, нажми **+**, затем **+ Create skill → Upload a skill** и выбери ZIP.
+4. В новом чате напиши: «Убери следы нейронки из текста: [вставь текст]».
+
+Работает на бесплатном тарифе Claude. Нет Claude: открой `SKILL.md`, скопируй текст без блока между `---` в инструкции проекта ChatGPT.
+
 ## Установка
 
 ### Claude Code
 
 ```sh
 mkdir -p ~/.claude/skills
-git clone <repo-url> ~/.claude/skills/humanizer-ru-pro
+git clone https://github.com/NeuroLaunch-AI/humanizer-ru-pro ~/.claude/skills/humanizer-ru-pro
 ```
 
 Или только SKILL.md:
@@ -27,11 +36,9 @@ mkdir -p ~/.claude/skills/humanizer-ru-pro
 cp SKILL.md ~/.claude/skills/humanizer-ru-pro/
 ```
 
-### Claude.ai (Веб-интерфейс)
+### Claude.ai (веб-интерфейс)
 
-1. Скачай репозиторий как ZIP.
-2. Зайди в Claude.ai, перейди в **Settings → Skills**.
-3. Нажми **Upload skill** и выбери ZIP.
+Смотри «Поставить за 2 минуты» выше. Нужен именно `humanizer-ru-pro.zip` из релиза: архив кнопки «Download ZIP» Claude.ai не примет, у папки внутри другое имя.
 
 ### API и локальные агенты
 
@@ -126,3 +133,9 @@ cp SKILL.md ~/.claude/skills/humanizer-ru-pro/
 ## Лицензия
 
 MIT
+
+## Автор
+
+Иван Суранов. Реклама до заявок на мне, всё остальное делают ИИ-помощники. Как это устроено изнутри, показываю в канале [@NeuroLaunch_AI](https://t.me/NeuroLaunch_AI).
+
+🎁 Это один из 7 ИИ-помощников под ёлку. Остальные забирай в боте: [@NeuroLauncherBot](https://t.me/NeuroLauncherBot?start=gift_gh_humanizer_ru_pro).
