@@ -15,10 +15,10 @@ Skill для AI-агентов. Убирает следы машинной ге�
 
 1. Скачай [humanizer-ru-pro.zip](https://github.com/NeuroLaunch-AI/humanizer-ru-pro/releases/latest/download/humanizer-ru-pro.zip). Архив не распаковывай.
 2. В Claude.ai открой **Settings → Capabilities** и включи **Code execution and file creation** (в новом меню **Create and edit files**).
-3. Открой **[Customize → Skills](https://claude.ai/customize/skills)**, нажми **+**, затем **+ Create skill → Upload a skill** и выбери ZIP.
-4. В новом чате напиши: «Убери следы нейронки из текста: [вставь текст]».
+3. Открой **[Plugins](https://claude.ai/plugins)**, нажми **Add → Upload plugin** и выбери ZIP. Если в меню вместо Plugins стоит Customize: **Customize → Skills → + → Create skill → Upload a skill**. [Справка Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+4. В новом чате напиши: "Убери следы нейронки из текста: [вставь текст]".
 
-Работает на бесплатном тарифе Claude. Нет Claude: открой `SKILL.md`, скопируй текст без блока между `---` в инструкции проекта ChatGPT.
+Работает на бесплатном тарифе Claude. Нет Claude: приложи `SKILL.md` файлом в проект ChatGPT и напиши в инструкциях: "Работай по файлу SKILL.md".
 
 ## Установка
 
@@ -38,7 +38,7 @@ cp SKILL.md ~/.claude/skills/humanizer-ru-pro/
 
 ### Claude.ai (веб-интерфейс)
 
-Смотри «Поставить за 2 минуты» выше. Нужен именно `humanizer-ru-pro.zip` из релиза: архив кнопки «Download ZIP» Claude.ai не примет, у папки внутри другое имя.
+Смотри "Поставить за 2 минуты" выше. Нужен именно `humanizer-ru-pro.zip` из релиза: архив кнопки "Download ZIP" Claude.ai не примет, у папки внутри другое имя.
 
 ### API и локальные агенты
 
